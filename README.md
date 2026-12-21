@@ -1,4 +1,4 @@
-# USERNAME
+# Salyh
 My GitHub profile, skills, and cybersecurity projects
 # Salyh Allaberdiev 👋
 
